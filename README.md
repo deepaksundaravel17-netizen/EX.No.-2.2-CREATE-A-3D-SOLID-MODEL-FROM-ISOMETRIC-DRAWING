@@ -109,5 +109,4 @@ Output:
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
 
-<img width="1031" height="733" alt="Screenshot 2026-12-07 100143" src="https://github.com/user-attachments/assets/66eb26a0-8804-44a1-a6fb-64ae95bfd7c4" />
 
